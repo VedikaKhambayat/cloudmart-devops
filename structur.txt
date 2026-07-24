@@ -1,0 +1,15 @@
+cloudmart-devops/
+
+├── app/
+├── docker/
+├── terraform/
+├── kubernetes/
+├── ansible/
+├── scripts/
+├── docs/
+├── .github/
+│   └── workflows/
+├── monitoring/
+├── nginx/
+├── README.md
+└── LICENSE
